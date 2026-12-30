@@ -1,24 +1,45 @@
-<h1 align="center">Hi 👋, I'm Yeshwanth</h1>
-<h3 align="center">🚀 Backend Java Developer | Java | Microservices | DevOps Learner | Spring Boot | SQL</h3>
+# 👋 Hi, I'm Yeshwanth
 
-- 💬 Ask me about **Java, J2EE, Spring, Spring Boot, SAP Hybris, RESTful web services, Microservices, AWS**
+\<h3 align="center">🚀 Backend Java Developer | Spring Boot | Microservices | AWS | DevOps Learner\</h3>
 
-<h3 align="left">Languages and Frameworks:</h3>
-<p align="left"> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-  <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
-  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a>
-  <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a>
- </a>
-</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Welcome%20to%20My%20Space&fontSize=35&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=Welcome%20to%20My%20Space\&fontSize=35\&fontColor=ffffff\&animation=fadeIn)" width="100%" /> \</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/yeshwanth-gosi/" target="_blank"> <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /> </a>
-</p>
+\<p align="center">   🌌 Building scalable applications | ☁️ Exploring Cloud & DevOps | 💻 Learning Every Day \</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 💼 Backend Java Developer
+- 🌱 Learning Kubernetes, Docker, Jenkins and AWS
+- 💬 Ask me about **Java, J2EE, Spring, Spring Boot, SAP Hybris, REST APIs, Microservices and AWS**
+- 🎯 Interested in Cloud Native Applications and DevOps
+
+### 🛠️ Languages, Frameworks & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,mongodb,kafka,aws,docker,kubernetes,jenkins,graphql](https://skillicons.dev/icons?i=java,spring,mysql,mongodb,kafka,aws,docker,kubernetes,jenkins,graphql)" />
+\</p>
+
+### ☁️ Cloud & DevOps Journey
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,linux,git,github](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,linux,git,github)" />
+\</p>
+
+### 🚀 Featured Project
+
+**RoboShop on AWS EKS**
+
+- Microservices-based application
+- Kubernetes deployments using Helm
+- AWS Application Load Balancer
+- HTTPS using ACM certificates
+- Persistent storage using EBS CSI
+- Route 53 domain configuration
+
+### 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/yeshwanth-gosi/](https://www.linkedin.com/in/yeshwanth-gosi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=100\&section=footer)" width="100%" /> \</p>
